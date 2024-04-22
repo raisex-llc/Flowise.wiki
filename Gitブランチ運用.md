@@ -1,7 +1,7 @@
 # Syncについて
 
 当リポジトリは https://github.com/FlowiseAI/Flowise からForkしている。  
-mainブランチは定期的にForkボタンを押してFork元のFlowiseと同期を取る。  
+mainブランチは定期的に「Sync fork」ボタンを押してFork元のFlowiseと同期を取る。  
 
 <img width="925" alt="スクリーンショット 2024-04-22 18 58 55" src="https://github.com/raisex-llc/Flowise/assets/129368256/4e73a81b-dea8-429d-8fd5-411f6df7994f">
 
@@ -12,9 +12,9 @@ mainブランチは定期的にForkボタンを押してFork元のFlowiseと同�
 
 # バージョンアップ追従フローについて
 
-オリジナルmain -> mainにsync -> raisex-main にPRを作成してマージする。
+オリジナル `main` -> `main` にsync -> `raisex-main` にPRを作成してマージする。
 
 # raisexでのFlowiseカスタムについて
 
-Githubフローを採用する。
+Githubフローを採用する。  
 `raisex-main` ブランチからトピックブランチを作成してカスタムする。
