@@ -12,7 +12,10 @@ mainブランチは定期的に「Sync fork」ボタンを押してFork元のFlo
 
 # バージョンアップ追従フローについて
 
-オリジナル `main` -> `main` にsync -> `raisex-main` にPRを作成してマージする。
+1. `raisex-main` からmain取込み用のトピックブランチを作成する。
+2. トピックブランチに `main` をマージする。
+3. トピックブランチと `raisex-main` とのコンフリクトがあれば解決する。
+4. トピックブランチを `raisex-main` にマージする。
 
 # raisexでのFlowiseカスタムについて
 
