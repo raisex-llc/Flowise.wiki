@@ -8,7 +8,7 @@ mainブランチは定期的に「Sync fork」ボタンを押してFork元のFlo
 
 # raisex-mainブランチについて
 
-[4c2ba109fd7cafd4bbeb9a297a489483dcbd757d](https://github.com/raisex-llc/Flowise/commit/4c2ba109fd7cafd4bbeb9a297a489483dcbd757d) のコミットから `raisex-main` ブランチを作成した。
+[4c2ba109fd7cafd4bbeb9a297a489483dcbd757d](https://github.com/raisex-llc/Flowise/commit/4c2ba109fd7cafd4bbeb9a297a489483dcbd757d) のコミットから `raisex-main` ブランチを作成した。  
 これをraisexのmainブランチとする。
 
 # バージョンアップ追従フローについて
